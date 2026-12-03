@@ -26,8 +26,8 @@ function printUpToN(N) {
   }
 }
 
-let N = 7;
-printUpToN(N);
+let printLimit = 7;
+printUpToN(printLimit);
 
 //#10)
 function countUpToN(N) {

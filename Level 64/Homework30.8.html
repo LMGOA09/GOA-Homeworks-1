@@ -1,0 +1,64 @@
+<!-- #9) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: sans-serif;
+        }
+    
+        .bell-container {
+            position: relative;
+            font-size: 50px;
+            display: inline-block;
+        }
+    
+        .bell {
+            display: inline-block;
+            transform-origin: top center;
+            animation: sway 2s ease-in-out infinite;
+        }
+    
+        .badge {
+            position: absolute;
+            top: 0;
+            right: -5px;
+            background: red;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: pulse 1.2s ease-in-out infinite;
+        }
+    
+        @keyframes sway {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(15deg); }
+            75% { transform: rotate(-15deg); }
+        }
+    
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+        }
+</style>
+</head>
+<body>
+    <div class="bell-container">
+        <span class="bell">🔔</span>
+        <span class="badge">3</span>
+    </div>
+</body>
+</html>

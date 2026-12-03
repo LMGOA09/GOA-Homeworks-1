@@ -1,0 +1,101 @@
+<!-- #8) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+        }
+    
+        .hero {
+            position: relative;
+            height: 100vh;
+            background: #1a1a2e;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+    
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            animation: slideUp 1s ease forwards;
+        }
+    
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+    
+        .hero button {
+            padding: 12px 25px;
+            font-size: 16px;
+            background: #e94560;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(233, 69, 96, 0.3);
+        }
+    
+        .circle1 {
+            width: 150px;
+            height: 150px;
+            top: 15%;
+            left: 15%;
+            animation: moveRight 4s ease-in-out infinite alternate;
+        }
+    
+        .circle2 {
+            width: 200px;
+            height: 200px;
+            bottom: 15%;
+            right: 15%;
+            animation: moveUpDown 5s ease-in-out infinite alternate;
+        }
+    
+        @keyframes slideUp {
+            from {
+              transform: translateY(50px);
+              opacity: 0;
+            }
+            to {
+              transform: translateY(0);
+              opacity: 1;
+            }
+        }
+    
+        @keyframes moveRight {
+            from { transform: translateX(0); }
+            to { transform: translateX(80px); }
+        }
+    
+        @keyframes moveUpDown {
+            from { transform: translateY(0); }
+            to { transform: translateY(-80px); }
+        }
+</style>
+</head>
+<body>
+    <section class="hero">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <h1>Welcome to Our Website</h1>
+        <p>We build clean, modern, and responsive web experiences.</p>
+        <button>Explore Now</button>
+    </section>
+</body>
+</html>

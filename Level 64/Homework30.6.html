@@ -1,0 +1,77 @@
+<!-- #7) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f4f4f4;
+        }
+
+        .pricing-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+            box-shadow: 0 4px 10px #0000001a;
+            transition: transform 0.3s ease;
+        }
+
+        .basic:hover, .premium:hover {
+            transform: translateY(-10px);
+        }
+
+        .pro:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #333333;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+        <div class="card basic">
+            <h2>Basic</h2>
+            <h3>$10</h3>
+            <button>Choose Plan</button>
+        </div>
+    
+        <div class="card pro">
+            <h2>Pro</h2>
+            <h3>$25</h3>
+            <button>Choose Plan</button>
+        </div>
+    
+        <div class="card premium">
+            <h2>Premium</h2>
+            <h3>$50</h3>
+            <button>Choose Plan</button>
+        </div>
+    </div>
+</body>
+</html>
