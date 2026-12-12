@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Consistent Navigation Bar -->
+    <header class="navbar">
+    <img src="Picsart_26-02-25_16-25-08-197.png" class="lm-logo"> 
+        <a href="Groupwork1.html" class="text-logo">LMTRAVELGEO</a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="Groupwork1.html">Home</a></li>
+            <li><a href="fleet.html">Fleet &amp; Routes</a></li>
+            <li><a href="contact.html" class="active">Log Entry</a></li>
+          </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title" style="text-align: center;">Submit Route Log &amp; Subscribe</h2>
+        <p class="section-subtitle" style="text-align: center;">Register an observer account or submit a new field timing report.</p>
+
+        <div class="form-box">
+            <form action="#" method="POST">
+                <!-- Text Input -->
+                <div class="form-group">
+                    <label for="observer-name">Observer Name *</label>
+                    <input type="text" id="observer-name" name="observer_name" placeholder="Enter your full name" required>
+                </div>
+              
+                <!-- Email Input -->
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="observer@example.com" required>
+                </div>
+              
+                <!-- Password Input -->
+                <div class="form-group">
+                    <label for="access-code">Observer Passcode *</label>
+                    <input type="password" id="access-code" name="access_code" placeholder="Create a passcode" minlength="6" required>
+                </div>
+              
+                <!-- Select Dropdown -->
+                <div class="form-group">
+                    <label for="network">Transit Network</label>
+                    <select id="network" name="network">
+                        <option value="tbilisi">Tbilisi Municipal Network</option>
+                        <option value="rustavi">Rustavi Intercity Lines (20–25)</option>
+                        <option value="mtskheta">Mtskheta Municipal Line #2</option>
+                    </select>
+                </div>
+              
+                <!-- Radio Buttons -->
+                <div class="form-group">
+                    <label>Vehicle Category:</label>
+                    <div class="inline-options">
+                        <label><input type="radio" name="vehicle_type" value="12m" checked> 12m / 18m Bus</label>
+                        <label><input type="radio" name="vehicle_type" value="8m"> 8m Midibus</label>
+                        <label><input type="radio" name="vehicle_type" value="microbus"> Microbus</label>
+                    </div>
+                </div>
+              
+                <!-- Textarea -->
+                <div class="form-group">
+                    <label for="notes">Route Timing &amp; Observations</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Enter route number, departure time, and vehicle model..."></textarea>
+                </div>
+              
+                <!-- Checkboxes -->
+                <div class="form-group">
+                    <label><input type="checkbox" name="newsletter" checked> Subscribe to monthly fleet updates</label>
+                    <label><input type="checkbox" name="terms" required> I confirm this field data is accurate *</label>
+                </div>
+              
+                <button type="submit" class="btn" style="width: 100%;">Submit Report</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Transit Ops Archive. Built with semantic HTML5 &amp; CSS3.</p>
+    </footer>
+</body>
+</html>
